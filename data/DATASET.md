@@ -64,3 +64,4 @@ returned, because duplicates are folded into one result. This matters for Q01 an
 | Q07 | Basit Azam | Gaffar | Should D08-P1 (definition of unfair means) be gold? | Kept out: it does not say what happens to the student |
 | Q11 | Basit Azam | Gaffar | Is D11-P3 (MT-201 assessment) relevant? | Kept out: it gives no marks |
 | Q12 | Basit Azam | Gaffar | Is D10-P2 (late *fee*) a "submission penalty"? | Kept out: it is a payment fine |
+Dataset contribution and edge-case documentation reviewed by Abdul Gaffar.
